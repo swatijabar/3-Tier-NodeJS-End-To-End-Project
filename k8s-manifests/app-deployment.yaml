@@ -17,7 +17,7 @@ spec:
       - name: regcred
       containers:
       - name: nodejs-app
-        image: swatijabar/nodejs-crud-project:50944d2efbf7dd80a49382bad6085beb1da46d9f
+        image: swatijabar/nodejs-crud-project:c3b947fff2de0621f344af4890a84a42b2bbcc71
         ports:
         - containerPort: 5000
         env:
